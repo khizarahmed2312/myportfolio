@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="aivbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#11161b"/>
+    </linearGradient>
+    <radialGradient id="aivg" cx="55%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#e2b887" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#aivbg)"/>
+  <rect width="1280" height="720" fill="url(#aivg)"/>
+  <g fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1.5">
+    <rect x="80" y="70" width="1120" height="580" rx="26"/>
+    <circle cx="640" cy="340" r="170" stroke="rgba(52,211,153,0.4)"/>
+    <circle cx="640" cy="340" r="115" stroke="rgba(226,184,135,0.45)"/>
+  </g>
+  <text x="120" y="128" fill="#34d399" font-family="monospace" font-size="18" letter-spacing="2">AI VIDEO GENERATION &amp; EDITING · SAMPLE</text>
+  <text x="640" y="332" text-anchor="middle" fill="#f4f4f5" font-family="sans-serif" font-weight="800" font-size="58" letter-spacing="-1">AI VISUAL STORYTELLING</text>
+  <text x="640" y="384" text-anchor="middle" fill="#a1a1aa" font-family="sans-serif" font-size="24">Prompted Scenes · Rhythmic Cuts · Captions &amp; Audio Sync</text>
+  <text x="120" y="596" fill="#e2b887" font-family="monospace" font-size="18">DROP YOUR .MP4 OR YOUTUBE LINK IN data/portfolio.js</text>
+</svg>

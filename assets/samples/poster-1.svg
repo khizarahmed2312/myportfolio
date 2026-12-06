@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#14141b"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="72%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#e2b887" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#e2b887" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="20%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0cba0"/>
+      <stop offset="100%" stop-color="#c89254"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1125" fill="url(#bg1)"/>
+  <rect width="900" height="1125" fill="url(#glow1)"/>
+  <rect width="900" height="1125" fill="url(#glow2)"/>
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <line x1="75" y1="0" x2="75" y2="1125"/>
+    <line x1="825" y1="0" x2="825" y2="1125"/>
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="1005" x2="900" y2="1005"/>
+  </g>
+  <rect x="75" y="70" width="230" height="36" rx="18" fill="rgba(226,184,135,0.14)" stroke="rgba(226,184,135,0.35)"/>
+  <text x="190" y="93" text-anchor="middle" fill="#f0cba0" font-family="monospace" font-size="15" letter-spacing="2">SAMPLE POSTER · 01</text>
+  <text x="825" y="93" text-anchor="end" fill="#a1a1aa" font-family="monospace" font-size="15" letter-spacing="2">EDITION 2026</text>
+
+  <circle cx="520" cy="480" r="210" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.55"/>
+  <circle cx="520" cy="480" r="155" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <polygon points="520,305 675,575 365,575" fill="rgba(226,184,135,0.09)" stroke="url(#gold)" stroke-width="2.5"/>
+  <circle cx="520" cy="480" r="46" fill="url(#gold)"/>
+
+  <text x="75" y="775" fill="#f4f4f5" font-family="sans-serif" font-weight="800" font-size="78" letter-spacing="-2">FUTURE TECH</text>
+  <text x="75" y="855" fill="url(#gold)" font-family="sans-serif" font-weight="800" font-size="78" letter-spacing="-2">&amp; AI SUMMIT</text>
+  <text x="75" y="918" fill="#a1a1aa" font-family="sans-serif" font-size="24">Editorial Social Poster · Grid &amp; Typography Concept</text>
+
+  <text x="75" y="1055" fill="#f4f4f5" font-family="monospace" font-size="18">DESIGNED BY KHIZAR AHMED</text>
+  <text x="825" y="1055" text-anchor="end" fill="#34d399" font-family="monospace" font-size="18">4:5 SOCIAL FORMAT</text>
+</svg>

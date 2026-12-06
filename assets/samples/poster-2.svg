@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#131620"/>
+    </linearGradient>
+    <radialGradient id="p2g1" cx="50%" cy="38%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p2g2" cx="75%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#e2b887" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#e2b887" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1125" fill="url(#p2bg)"/>
+  <rect width="900" height="1125" fill="url(#p2g1)"/>
+  <rect width="900" height="1125" fill="url(#p2g2)"/>
+
+  <rect x="70" y="68" width="230" height="36" rx="18" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.38)"/>
+  <text x="185" y="91" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="15" letter-spacing="2">AI CAMPAIGN · 02</text>
+
+  <rect x="170" y="190" width="560" height="440" rx="34" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.14)"/>
+  <circle cx="450" cy="410" r="145" fill="rgba(52,211,153,0.12)" stroke="#34d399" stroke-width="2"/>
+  <rect x="350" y="310" width="200" height="200" rx="28" transform="rotate(22 450 410)" fill="rgba(226,184,135,0.16)" stroke="#e2b887" stroke-width="2.5"/>
+  <circle cx="450" cy="410" r="34" fill="#f0cba0"/>
+
+  <text x="70" y="755" fill="#f4f4f5" font-family="sans-serif" font-weight="800" font-size="70" letter-spacing="-2">NEXT-GEN</text>
+  <text x="70" y="835" fill="#34d399" font-family="sans-serif" font-weight="800" font-size="70" letter-spacing="-2">CREATIVE AI</text>
+  <text x="70" y="902" fill="#a1a1aa" font-family="sans-serif" font-size="24">Social Campaign Poster · AI Concept &amp; Brand Visual</text>
+
+  <line x1="70" y1="965" x2="830" y2="965" stroke="rgba(255,255,255,0.12)"/>
+  <text x="70" y="1025" fill="#f4f4f5" font-family="monospace" font-size="18">CONTENT CREATION · KHIZAR AHMED</text>
+  <text x="830" y="1025" text-anchor="end" fill="#e2b887" font-family="monospace" font-size="18">SOCIAL READY</text>
+</svg>
